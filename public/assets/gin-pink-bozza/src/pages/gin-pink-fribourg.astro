@@ -1,0 +1,168 @@
+---
+---
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#111A6A" />
+    <meta name="description" content="Gin Pink DKF au pamplemousse rose — informations et contact pour la région de Fribourg." />
+    <title>Gin Pink Fribourg</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lilita+One&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <main class="pink-page">
+      <header class="intro">
+        <h1>GIN PINK</h1>
+        <p>Un gin tonic au pamplemousse rose, frais, fruité et agréablement doux, proposé par l’entreprise tessinoise DKF.</p>
+      </header>
+
+      <div class="product-images">
+        <img class="glass" src="/assets/gin-pink/bicchiere.webp" alt="Gin Pink DKF avec des glaçons et une tranche de pamplemousse" />
+        <img class="tap" src="/assets/gin-pink/fusto-spina.webp" alt="Système de service DKF avec tireuse et fût" />
+      </div>
+
+      <section class="info-section" aria-labelledby="ingredients">
+        <h2 id="ingredients">Ingrédients</h2>
+        <p>Eau, sucre, alcool, arômes naturels, extrait de pamplemousse, dioxyde de carbone, acide citrique, sorbate de potassium, benzoate de sodium, colorants.</p>
+      </section>
+
+      <section class="info-section" aria-labelledby="interesse">
+        <h2 id="interesse">Intéressé ?</h2>
+        <p>Le Gin Pink est disponible en fûts de 20 litres et peut être servi simplement et rapidement grâce à une tireuse.</p>
+        <p>Pratique et efficace, ce système permet de servir des cocktails frais jusqu’à 2 °C, sans bouteilles de CO₂. Une solution idéale pour les fêtes, les événements, les bars et les festivals.</p>
+        <p>Le Gin Pink est fourni par l’entreprise tessinoise DKF. Pour la région de Fribourg, le représentant est Eric Bianda.</p>
+      </section>
+
+      <section class="info-section contacts" aria-labelledby="contacts">
+        <h2 id="contacts">Contacts</h2>
+        <p class="contact-name">Eric Bianda</p>
+        <a class="email-button" href="mailto:eric17bianda@gmail.com">eric17bianda@gmail.com</a>
+        <p class="contact-detail">WhatsApp : 079 747 42 29</p>
+        <p class="contact-detail">Instagram : @drinking_factory</p>
+      </section>
+    </main>
+  </body>
+</html>
+
+<style>
+  :global(html) {
+    background: #111A6A;
+    color-scheme: dark;
+  }
+
+  :global(body) {
+    margin: 0;
+    min-height: 100vh;
+    background: #111A6A;
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .pink-page, .pink-page * { box-sizing: border-box; }
+
+  .pink-page {
+    --pink: #DA3F73;
+    --pink-light: #EE6493;
+    width: min(100%, 820px);
+    margin: 0 auto;
+    padding: 26px 22px 48px;
+    text-align: center;
+    font-size: 1.05rem;
+    line-height: 1.55;
+    overflow-wrap: break-word;
+  }
+
+  h1 {
+    margin: 0 0 18px;
+    font-family: 'Lilita One', 'Arial Black', sans-serif;
+    font-size: clamp(2.7rem, 13vw, 6.6rem);
+    line-height: 1;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    color: var(--pink);
+    text-shadow: 0 5px 12px rgba(0,0,0,.42);
+  }
+
+  p { margin: 0; }
+
+  .intro p {
+    max-width: 610px;
+    margin: 0 auto;
+    font-size: 1.08rem;
+    line-height: 1.5;
+  }
+
+  .product-images {
+    display: grid;
+    grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+    align-items: end;
+    gap: 10px;
+    max-width: 570px;
+    margin: 26px auto 30px;
+  }
+
+  .product-images img {
+    display: block;
+    width: 100%;
+    height: clamp(170px, 57vw, 360px);
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 8px 12px rgba(0,0,0,.25));
+  }
+
+  .info-section {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 25px 0;
+    border-top: 1px solid rgba(238,100,147,.48);
+  }
+
+  h2 {
+    font-family: 'Anton', 'Arial Narrow', Arial, sans-serif;
+    font-size: clamp(1.85rem, 7vw, 2.8rem);
+    text-transform: uppercase;
+    letter-spacing: .025em;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--pink-light);
+    text-shadow: 0 3px 7px rgba(0,0,0,.35);
+    margin: 0 0 15px;
+  }
+
+  .info-section p + p { margin-top: 13px; }
+
+  .contacts { padding-bottom: 0; }
+  .contact-name { font-size: 1.25rem; font-weight: 700; }
+
+  .email-button {
+    display: inline-block;
+    max-width: 100%;
+    margin: 15px 0 19px;
+    padding: 13px 17px;
+    background: #B92559;
+    color: #fff;
+    border-radius: 9px;
+    box-shadow: 0 5px 12px rgba(0,0,0,.3);
+    font-size: clamp(.94rem, 4.2vw, 1.15rem);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background .2s ease;
+  }
+
+  .email-button:hover { background: #A91D4E; }
+  .email-button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  .contact-detail { font-size: 1rem; }
+  .contacts .contact-detail + .contact-detail { margin-top: 5px; }
+
+  @media (min-width: 700px) {
+    .pink-page { padding: 48px 42px 64px; font-size: 1.15rem; }
+    .intro p { font-size: 1.22rem; }
+    .product-images { gap: 30px; margin: 36px auto 42px; }
+    .info-section { padding: 35px 0; }
+  }
+</style>

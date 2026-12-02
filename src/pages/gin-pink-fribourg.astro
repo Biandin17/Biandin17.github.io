@@ -6,33 +6,211 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#111A6A" />
+    <meta name="description" content="Gin Pink DKF au pamplemousse rose — informations et contact pour la région de Fribourg." />
     <title>Gin Pink Fribourg</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Lilita+One&display=swap" rel="stylesheet" />
   </head>
-
   <body>
-    <main>
-      <h1>Gin Pink</h1>
+    <main class="pink-page">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">DKF <span></span> Fribourg</p>
+          <h1>GIN PINK</h1>
+          <p class="intro">Un gin tonic au pamplemousse rose, frais, fruité et agréablement doux, proposé par l’entreprise tessinoise DKF.</p>
+        </div>
+        <div class="product-images">
+          <div class="glass-wrap">
+            <img class="glass" src="/assets/gin-pink/bicchiere.webp" alt="Gin Pink DKF avec des glaçons et une tranche de pamplemousse" width="646" height="1100" fetchpriority="high" />
+          </div>
+          <div class="tap-wrap">
+            <img class="tap" src="/assets/gin-pink/fusto-spina.webp" alt="Système de service DKF avec tireuse et fût (illustration)" width="742" height="898" />
+          </div>
+        </div>
+      </header>
+
+      <section class="ingredients" aria-labelledby="ingredients">
+        <div class="ingredients-head">
+          <h2 id="ingredients">Ingrédients</h2>
+          <img class="grapefruit" src="/assets/gin-pink/pompelmo.webp" width="420" height="372" alt="" aria-hidden="true" loading="lazy" />
+        </div>
+        <p>Eau, sucre, alcool, arômes naturels, extrait de pamplemousse, dioxyde de carbone, acide citrique, sorbate de potassium, benzoate de sodium, colorants.</p>
+      </section>
+
+      <section class="business" aria-labelledby="interesse">
+        <h2 id="interesse">Intéressé ?</h2>
+        <p class="lead">Le Gin Pink est disponible en fûts de 20 litres et peut être servi simplement et rapidement grâce à une tireuse.</p>
+        <p>Pratique et efficace, ce système permet de servir des cocktails frais jusqu’à 2 °C, sans bouteilles de CO₂. Une solution idéale pour les fêtes, les événements, les bars et les festivals.</p>
+        <p class="representative">Le Gin Pink est fourni par l’entreprise tessinoise DKF. Pour la région de Fribourg, le représentant est Eric Bianda.</p>
+      </section>
+
+      <section class="contacts" aria-labelledby="contacts">
+        <h2 id="contacts">Contacts</h2>
+        <p class="contact-name">Eric Bianda</p>
+        <a class="email-button" href="mailto:eric17bianda@gmail.com">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span>eric17bianda@gmail.com</span>
+          <svg class="arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg>
+        </a>
+        <div class="contact-details">
+          <p>WhatsApp : 079 747 42 29</p>
+          <p>Instagram : @drinking_factory</p>
+        </div>
+      </section>
     </main>
   </body>
 </html>
 
 <style>
+  :global(html) {
+    background: #111A6A;
+    color-scheme: dark;
+  }
+
   :global(body) {
     margin: 0;
     min-height: 100vh;
-    background-color: #F8D7E3;
-    font-family: Arial, sans-serif;
-    color: #000000;
+    background: #111A6A;
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
   }
 
-  main {
-    padding: 40px 20px;
-    text-align: center;
+  .pink-page, .pink-page * { box-sizing: border-box; }
+
+  .pink-page {
+    --pink: #DA3F73;
+    --pink-light: #F27BA3;
+    --ink: #111A6A;
+    --muted: #E3E5F5;
+    width: min(100%, 1040px);
+    margin: 0 auto;
+    padding: 32px 22px 40px;
+    text-align: left;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
   }
 
+  p { margin: 0; }
+  h1, h2 { margin: 0; }
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .eyebrow span { width: 17px; height: 1px; background: var(--pink-light); }
   h1 {
-    margin: 0;
-    font-size: clamp(3rem, 12vw, 7rem);
-    font-weight: 800;
+    margin: 13px 0 15px;
+    font-family: 'Lilita One', 'Arial Black', Impact, sans-serif;
+    font-size: clamp(2.8rem, 13vw, 7rem);
+    font-weight: 700;
+    font-synthesis: none;
+    letter-spacing: -.015em;
+    line-height: .98;
+    color: var(--pink);
+    text-shadow: 0 4px 10px rgba(0,0,0,.24);
+  }
+  .intro { max-width: 34rem; font-size: 1.06rem; line-height: 1.55; color: #fff; }
+  .product-images {
+    display: grid;
+    grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr);
+    align-items: end;
+    gap: 10px;
+    margin: 28px 0 30px;
+    padding: 4px 0 12px;
+    background: radial-gradient(ellipse at 42% 66%, rgba(218,63,115,.16), transparent 69%);
+  }
+  .product-images img {
+    display: block;
+    width: 100%;
+    height: auto;
+    filter: drop-shadow(0 9px 12px rgba(0,0,0,.2));
+  }
+  .glass-wrap { padding-bottom: 1px; }
+  .tap-wrap { padding-bottom: 4px; }
+  @media (prefers-reduced-motion: no-preference) {
+    .product-images { animation: arrive .55s ease-out both; }
+    @keyframes arrive { from { opacity: .35; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+  }
+  h2 {
+    font-family: 'Anton', Impact, 'Arial Narrow', sans-serif;
+    font-weight: 700;
+    font-synthesis: none;
+    font-size: clamp(1.9rem, 7vw, 2.8rem);
+    letter-spacing: .025em;
+    line-height: 1.15;
+    color: var(--pink-light);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  .ingredients {
+    border-radius: 14px;
+    padding: 21px 20px 24px;
+    background: #FBE7EF;
+    color: #242853;
+    overflow: hidden;
+  }
+  .ingredients-head { display: flex; align-items: center; justify-content: space-between; gap: 5px; margin-bottom: 8px; }
+  .ingredients h2 { color: var(--ink); margin: 0; font-size: clamp(1.45rem, 6.2vw, 2.6rem); }
+  .grapefruit { width: clamp(60px, 19vw, 96px); height: auto; flex: none; }
+  .ingredients p { font-size: .97rem; line-height: 1.65; }
+  .business { padding: 36px 0 30px; }
+  .business p { max-width: 43rem; color: var(--muted); }
+  .business .lead { color: #fff; font-weight: 600; font-size: 1.08rem; }
+  .business p + p { margin-top: 14px; }
+  .business .representative { margin-top: 19px; padding-left: 14px; border-left: 3px solid var(--pink-light); color: #fff; }
+  .contacts {
+    border-top: 1px solid rgba(255,255,255,.23);
+    padding: 28px 0 0;
+  }
+  .contact-name { font-weight: 700; font-size: 1.2rem; }
+  .email-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 365px;
+    min-height: 52px;
+    margin: 14px 0 18px;
+    padding: 13px 14px;
+    background: #B92559;
+    color: #fff;
+    font-size: clamp(.83rem, 3.8vw, 1rem);
+    line-height: 1.35;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 9px;
+    transition: background .2s ease, transform .2s ease;
+  }
+  .email-button svg { flex: none; }
+  .email-button span { min-width: 0; overflow-wrap: anywhere; }
+  .email-button .arrow { margin-left: auto; }
+  .email-button:hover { background: #A21F4D; }
+  .email-button:active { transform: scale(.99); }
+  .email-button:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+  .contact-details { color: var(--muted); font-size: .95rem; }
+  .contact-details p + p { margin-top: 5px; }
+  @media (min-width: 760px) {
+    .pink-page { padding: 56px 48px 56px; font-size: 1.05rem; }
+    .hero { display: grid; grid-template-columns: minmax(0,.95fr) minmax(0,1.05fr); gap: 38px; align-items: center; padding-bottom: 45px; }
+    h1 { font-size: clamp(3.4rem, 7.8vw, 6.25rem); }
+    .intro { font-size: 1.16rem; }
+    .product-images { margin: 0; }
+    .ingredients { padding: 28px 34px 30px; }
+    .ingredients-head { margin-bottom: 5px; }
+    .ingredients p { max-width: 49rem; font-size: 1.05rem; }
+    .business { padding: 40px 0; }
+    .contacts { padding-top: 34px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .email-button { transition: none; }
   }
 </style>
