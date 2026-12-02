@@ -41,7 +41,7 @@
 
       <section class="business" aria-labelledby="interesse">
         <h2 id="interesse">Intéressé ?</h2>
-        <p class="lead">Le Gin Pink est disponible en fûts de 20 litres et peut être servi simplement et rapidement grâce à une tireuse.</p>
+        <p>Le Gin Pink est disponible en fûts de 20 litres et peut être servi simplement et rapidement grâce à une tireuse.</p>
         <p>Pratique et efficace, ce système permet de servir des cocktails frais jusqu’à 2 °C, sans bouteilles de CO₂. Une solution idéale pour les fêtes, les événements, les bars et les festivals.</p>
         <p class="representative">Le Gin Pink est fourni par l’entreprise tessinoise DKF. Pour la région de Fribourg, le représentant est Eric Bianda.</p>
       </section>
@@ -135,7 +135,12 @@
     filter: drop-shadow(0 9px 12px rgba(0,0,0,.2));
   }
   .glass-wrap { padding-bottom: 1px; }
-  .tap-wrap { padding-bottom: 4px; }
+  .tap-wrap { padding-bottom: 0; }
+  .product-images .tap {
+    width: 92%;
+    margin-inline: auto;
+    transform: translateY(4px);
+  }
   @media (prefers-reduced-motion: no-preference) {
     .product-images { animation: arrive .55s ease-out both; }
     @keyframes arrive { from { opacity: .35; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
@@ -163,8 +168,7 @@
   .grapefruit { width: clamp(60px, 19vw, 96px); height: auto; flex: none; }
   .ingredients p { font-size: .97rem; line-height: 1.65; }
   .business { padding: 36px 0 30px; }
-  .business p { max-width: 43rem; color: var(--muted); }
-  .business .lead { color: #fff; font-weight: 600; font-size: 1.08rem; }
+  .business p { max-width: 43rem; color: #fff; font-size: 1em; font-weight: 400; }
   .business p + p { margin-top: 14px; }
   .business .representative { margin-top: 19px; padding-left: 14px; border-left: 3px solid var(--pink-light); color: #fff; }
   .contacts {
