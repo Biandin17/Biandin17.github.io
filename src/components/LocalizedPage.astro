@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteHeader from './SiteHeader.astro';
 import ContactSection from './ContactSection.astro';
 import GraphicPortfolio from './GraphicPortfolio.astro';
+import PastEvents from './PastEvents.astro';
 import { getCopy } from '../data/i18n.js';
 
 const { lang, slug } = Astro.props;
@@ -80,11 +81,14 @@ const introductionClass = slug === 'grafic-designer'
     {slug === 'grafic-designer' ? (
       <GraphicPortfolio lang={lang} />
     ) : slug === 'sh-events' ? (
-      <section class="event-experience-section" aria-label={page.experience.label}>
-        <p class="event-experience-copy">
-          {page.experience.beforeLink}{page.experience.linkLabel}.
-        </p>
-      </section>
+      <>
+        <PastEvents lang={lang} />
+        <section class="event-experience-section" aria-label={page.experience.label}>
+          <p class="event-experience-copy">
+            {page.experience.beforeLink}{page.experience.linkLabel}.
+          </p>
+        </section>
+      </>
     ) : (
       <section
         class="empty-content-area"

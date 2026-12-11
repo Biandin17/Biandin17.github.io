@@ -60,6 +60,29 @@ export const translations = {
       'sh-events': {
         title: 'SH Events',
         imageAlt: 'Il prossimo evento è in arrivo. Ulteriori informazioni saranno annunciate presto.',
+        pastEvents: {
+          title: "Eventi passati",
+          view: "Ingrandisci",
+          close: "Chiudi immagine",
+          previous: "Immagine precedente",
+          next: "Immagine successiva",
+          events: {
+            snap: {
+              title: "SNAP-PRE",
+              role: "Powered by Steelheads",
+              description: "Evento organizzato da Steelheads.",
+              meta: "15 ottobre 2026 · Fribourg",
+              imageAlt: "Locandina di SNAP-PRE, pre-party ufficiale UGA, 15 ottobre 2026"
+            },
+            ski: {
+              title: "Skibörse Fribourg",
+              role: "Collaborazione",
+              description: "Supporto e promozione a cura di Steelheads.",
+              meta: "17–18 novembre 2026 · Fri-Son, Fribourg",
+              imageAlt: "Locandina di Skibörse Fribourg, 17 e 18 novembre 2026"
+            }
+          }
+        },
         experience: {
           label: 'Esperienza nell’organizzazione di eventi',
           beforeLink: 'Organizzo eventi dal 2023, dapprima nel Comitato feste degli studenti del Liceo di Locarno. Successivamente ho proseguito questa attività nell’U.G.A., l’associazione dei ticinesi a Friborgo, ricoprendo anche il ruolo di Partner Manager. Dal 2026 organizzo eventi anche in modo indipendente, dopo aver approfondito le mie conoscenze attraverso diversi corsi universitari dedicati all’',
@@ -69,7 +92,7 @@ export const translations = {
       'grafic-designer': {
         title: 'Graphic Designer',
         paragraphs: [
-          'Ho imparato da autodidatta a utilizzare i software di grafica e Photoshop. Ho oltre sei anni di esperienza con questi programmi e ho realizzato progetti per diverse organizzazioni, tra cui VMI, Uga Fribourg e Gusta Carona.',
+          'Ho imparato da autodidatta a utilizzare i software di grafica e Photoshop. Ho oltre sei anni di esperienza con questi programmi e ho realizzato progetti per diverse organizzazioni, tra cui VMI, HCAP, Uga Fribourg e Gusta Carona.',
           'Se hai bisogno di una grafica, un logo o un volantino, non esitare a contattarmi!'
         ],
         portfolio: {
@@ -85,9 +108,19 @@ export const translations = {
               meta: '2026',
               imageAlt: 'Save the date realizzato per il 50° anniversario di VMI'
             },
+            hcap: {
+              title: "HCAP — Insieme per l’Ambrì",
+              meta: "Flyer evento · 2026",
+              imageAlt: "Locandina Insieme per l’Ambrì, 17 ottobre 2026"
+            },
             uga: {
               title: 'UGA Fribourg',
               meta: 'Comunicazione eventi 2025–2026'
+            },
+            nova: {
+              title: "NOVA — New, Gin Pink a Friburgo",
+              meta: "Flyer promozionale · 2026",
+              imageAlt: "Flyer promozionale Gin Pink per NOVA a Friburgo"
             },
             gusta: {
               title: 'Gusta Carona',
@@ -161,6 +194,29 @@ export const translations = {
       'sh-events': {
         title: 'SH Events',
         imageAlt: 'Le prochain événement arrive bientôt. De plus amples informations seront annoncées prochainement.',
+        pastEvents: {
+          title: "Événements passés",
+          view: "Agrandir",
+          close: "Fermer l’image",
+          previous: "Image précédente",
+          next: "Image suivante",
+          events: {
+            snap: {
+              title: "SNAP-PRE",
+              role: "Powered by Steelheads",
+              description: "Événement organisé par Steelheads.",
+              meta: "15 octobre 2026 · Fribourg",
+              imageAlt: "Affiche de SNAP-PRE, pré-soirée officielle de l’UGA, 15 octobre 2026"
+            },
+            ski: {
+              title: "Skibörse Fribourg",
+              role: "Collaboration",
+              description: "Soutien et promotion assurés par Steelheads.",
+              meta: "17–18 novembre 2026 · Fri-Son, Fribourg",
+              imageAlt: "Affiche de la Bourse aux skis de Fribourg, 17 et 18 novembre 2026"
+            }
+          }
+        },
         experience: {
           label: 'Expérience dans l’organisation d’événements',
           beforeLink: 'J’organise des événements depuis 2023, d’abord au sein du comité des fêtes des élèves du Liceo di Locarno. J’ai ensuite poursuivi cette activité au sein de l’U.G.A., l’association des Tessinois à Fribourg, où j’ai également occupé le rôle de Partner Manager. Depuis 2026, j’organise aussi des événements de manière indépendante, après avoir approfondi mes connaissances grâce à plusieurs cours universitaires consacrés à l’',
@@ -170,7 +226,7 @@ export const translations = {
       'grafic-designer': {
         title: 'Graphiste',
         paragraphs: [
-          'J’ai appris en autodidacte à utiliser les logiciels de graphisme et Photoshop. J’ai plus de six ans d’expérience avec ces programmes et j’ai réalisé des projets pour différentes organisations, notamment VMI, Uga Fribourg et Gusta Carona.',
+          'J’ai appris en autodidacte à utiliser les logiciels de graphisme et Photoshop. J’ai plus de six ans d’expérience avec ces programmes et j’ai réalisé des projets pour différentes organisations, notamment VMI, HCAP, Uga Fribourg et Gusta Carona.',
           'Si vous avez besoin d’un visuel, d’un logo ou d’un flyer, n’hésitez pas à me contacter !'
         ],
         portfolio: {
@@ -186,9 +242,19 @@ export const translations = {
               meta: '2026',
               imageAlt: 'Save the date réalisé pour le 50e anniversaire de VMI'
             },
+            hcap: {
+              title: "HCAP — Insieme per l’Ambrì",
+              meta: "Flyer événementiel · 2026",
+              imageAlt: "Affiche Insieme per l’Ambrì, 17 octobre 2026"
+            },
             uga: {
               title: 'UGA Fribourg',
               meta: 'Communication événementielle 2025–2026'
+            },
+            nova: {
+              title: "NOVA — New, Gin Pink à Fribourg",
+              meta: "Flyer promotionnel · 2026",
+              imageAlt: "Flyer promotionnel Gin Pink pour NOVA à Fribourg"
             },
             gusta: {
               title: 'Gusta Carona',
@@ -262,6 +328,29 @@ export const translations = {
       'sh-events': {
         title: 'SH Events',
         imageAlt: 'The next event is coming up. More information will be announced soon.',
+        pastEvents: {
+          title: "Past Events",
+          view: "Enlarge",
+          close: "Close image",
+          previous: "Previous image",
+          next: "Next image",
+          events: {
+            snap: {
+              title: "SNAP-PRE",
+              role: "Powered by Steelheads",
+              description: "Event organised by Steelheads.",
+              meta: "15 October 2026 · Fribourg",
+              imageAlt: "Poster for SNAP-PRE, the official UGA pre-party, 15 October 2026"
+            },
+            ski: {
+              title: "Skibörse Fribourg",
+              role: "Collaboration",
+              description: "Support and promotion provided by Steelheads.",
+              meta: "17–18 November 2026 · Fri-Son, Fribourg",
+              imageAlt: "Poster for Skibörse Fribourg, 17 and 18 November 2026"
+            }
+          }
+        },
         experience: {
           label: 'Experience in event organisation',
           beforeLink: 'I have been organising events since 2023, initially as part of the student events committee at Liceo di Locarno. I later continued this work with U.G.A., the association of Ticino students in Fribourg, where I also served as Partner Manager. Since 2026, I have also been organising events independently, after expanding my knowledge through several university courses in ',
@@ -271,7 +360,7 @@ export const translations = {
       'grafic-designer': {
         title: 'Graphic Designer',
         paragraphs: [
-          'I’m self-taught in using design software and Photoshop. I have over six years’ experience using these programmes and I’ve created designs for various organisations, including VMI, Uga Fribourg and Gusta Carona.',
+          'I’m self-taught in using design software and Photoshop. I have over six years’ experience using these programmes and I’ve created designs for various organisations, including VMI, HCAP, Uga Fribourg and Gusta Carona.',
           'If you need a graphic design, a logo or a flyer, please don’t hesitate to contact me!'
         ],
         portfolio: {
@@ -287,9 +376,19 @@ export const translations = {
               meta: '2026',
               imageAlt: 'Save the date created for VMI’s 50th anniversary'
             },
+            hcap: {
+              title: "HCAP — Insieme per l’Ambrì",
+              meta: "Event flyer · 2026",
+              imageAlt: "Poster for Insieme per l’Ambrì, 17 October 2026"
+            },
             uga: {
               title: 'UGA Fribourg',
               meta: 'Event communication 2025–2026'
+            },
+            nova: {
+              title: "NOVA — New, Gin Pink in Fribourg",
+              meta: "Promotional flyer · 2026",
+              imageAlt: "Gin Pink promotional flyer for NOVA in Fribourg"
             },
             gusta: {
               title: 'Gusta Carona',
